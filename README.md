@@ -1,29 +1,74 @@
+<p align="center"><img src="assets/PIC1.PNG" width="480" alt="Фредди на фоне меню PSP"></p>
+
 # Five Nights at Freddy's 1 PSP
 
-Unofficial PSP port by **darksharky10** · v1.6
+<img align="right" src="assets/ICON0.PNG" width="144" alt="Иконка игры в XMB">
 
-[Download the PSP build](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP/releases/download/v1.6/FNaF-1-PSP-v1.6.zip)
+**v1.6 · PSP / PPSSPP · Порт от [darksharky10](https://github.com/darksharky10)**
 
-## Installation
+[**Скачать для PSP · ZIP, 39,9 МиБ**](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP/releases/download/v1.6/FNaF-1-PSP-v1.6.zip) · [Релиз](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP/releases/tag/v1.6) · [English guide](README.en.md)
 
-1. Download the ZIP from Releases. Back up your existing `night.dat` if you are upgrading.
-2. Copy the included `PSP` folder to the root of your Memory Stick. Check that `PSP/GAME/FNAF/EBOOT.PBP` sits alongside the two data files and five call recordings.
-3. Launch the game from the Game menu on a homebrew-enabled PSP. In PPSSPP, open `EBOOT.PBP`.
+Доживи до 6 утра в пиццерии Freddy Fazbear’s Pizza. Следи за аниматрониками по 11 камерам, проверяй коридоры и вовремя закрывай двери. Свет, двери и монитор расходуют ограниченный запас энергии.
 
-## Controls
+В этом неофициальном порте есть пять основных ночей, шестая ночь и Custom Night. После прохождения пятой ночи открывается шестая, после шестой — настройка сложности для каждого из четырёх аниматроников.
 
-| Button | Action |
-| --- | --- |
-| D-pad or analog stick | Look left or right in the office |
-| Triangle | Raise or lower the monitor |
-| D-pad on the monitor | Select an adjacent camera |
-| L / R | Hold for lights, or cycle cameras on the monitor |
-| Square / Circle | Left / right door |
-| Start | Pause |
-| Select | Mute the call while the prompt is visible |
+> В игре есть вспышки света, громкие звуки и резкие скримеры.
 
-The public build has a silent XMB preview. In-game audio and phone calls are included. Startup was tested in PPSSPP. Exact parity with the PC version and performance on all PSP models have not been verified.
+## Установка на PSP
 
-## Credits
+1. Скачай [FNaF-1-PSP-v1.6.zip](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP/releases/download/v1.6/FNaF-1-PSP-v1.6.zip) из раздела **Releases**. В архивах **Source code** игры нет.
+2. Распакуй ZIP на компьютере. Подключи PSP по USB или вставь карту в картридер.
+3. Скопируй папку **PSP** из архива в корень карты памяти, объединив её с существующей папкой PSP. Для запуска нужна прошивка с поддержкой homebrew.
+4. Проверь расположение файлов по схеме ниже. Безопасно отключи карту и открой **Игра → Memory Stick → Five Nights at Freddy's 1 PSP**.
 
-PSP port by darksharky10. Original game and characters by Scott Cawthon. This is an unofficial fan project. See [LICENSE](LICENSE) for rights and attribution.
+```text
+PSP/
+└── GAME/
+    └── FNAF/
+        ├── EBOOT.PBP
+        ├── audio.bin
+        ├── frames.bin
+        ├── call1.pcm
+        ├── call2.pcm
+        ├── call3.pcm
+        ├── call4.pcm
+        └── call5.pcm
+```
+
+**Обновление.** Сохрани копию `PSP/GAME/FNAF/night.dat`, если файл уже есть. Скопируй поверх старой версии восемь файлов из архива. Сохранение оставь в папке игры.
+
+**PPSSPP.** Распакуй весь архив и открой `PSP/GAME/FNAF/EBOOT.PBP` в эмуляторе. Все файлы данных должны лежать рядом с ним.
+
+## Управление
+
+| Где | Кнопки | Действие |
+| --- | --- | --- |
+| Главное меню | ↑ ↓ и ✕ | Выбрать и подтвердить |
+| Главное меню | SELECT | Выйти из игры |
+| Офис | ← → или аналоговый стик | Осмотреться |
+| Офис | □ / ○ | Открыть или закрыть левую / правую дверь |
+| Офис | Удерживать L / R | Подсветить левый / правый коридор |
+| Офис | ✕ | Нажать на нос Фредди |
+| Ночь | △ | Поднять или опустить монитор |
+| Монитор | Крестовина | Перейти к соседней камере на карте |
+| Монитор | L / R | Предыдущая / следующая камера по порядку |
+| Звонок | SELECT | Отключить голос в первые 40 секунд |
+| Ночь | START | Пауза или продолжение |
+| Пауза | SELECT | Вернуться в главное меню |
+| Custom Night | ← → и ↑ ↓ | Выбрать персонажа и задать ИИ от 0 до 20 |
+| Custom Night | ✕ / ○ | Начать ночь / вернуться |
+
+## Скриншоты
+
+![Меню, офис, камеры, Custom Night и карточка первой ночи](assets/screens.png)
+
+## Если что-то пошло не так
+
+- **Игра не появилась в меню.** Проверь, что путь заканчивается на `PSP/GAME/FNAF/EBOOT.PBP`. Частая ошибка — лишняя папка PSP внутри PSP.
+- **Чёрный экран.** Попробуй удерживать R при запуске. Это резервный видеорежим с отключённым звуком. Для обычного режима запусти игру заново без зажатых кнопок.
+- **Нет музыки при выборе игры.** В публичной версии XMB без звука. Внутри игры сохранены музыка, эффекты и телефонные звонки. Камера 6 на кухне передаёт только звук.
+- **Ошибка осталась.** [Создай issue](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP/issues/new). Укажи модель PSP, прошивку или версию PPSSPP, ночь и действия перед ошибкой. При проблеме запуска приложи `display.log` из папки FNAF, если он появился.
+
+## Авторы и права
+
+Порт для PSP — **darksharky10**. Оригинальная Five Nights at Freddy’s — **Scott Cawthon**. Это неофициальный фанатский проект. [Условия использования авторских доработок](LICENSE).
